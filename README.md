@@ -119,7 +119,6 @@ Revisei o projeto antes de publicar com a ajuda do **Claude**. Ele me ajudou a r
 - **O `.sort()` mexia direto no cache do React Query**; agora a ordenação é feita numa cópia da lista.
 - **Botão de compartilhar**: era `type="submit"`, chamava `canShare()` sem argumentos e não tratava quando a pessoa cancelava.
 - **Botões desabilitados enquanto a requisição roda**, para não criar a mesma sala ou pergunta duas vezes.
-- **Mensagem de sala vazia** e corrigi o título da aba, que estava "Ask my anything".
 - **Criei a versão web** para o GitHub Pages, com dados salvos no navegador e uma sala de exemplo.
 
 ## 🛠️ Tecnologias
