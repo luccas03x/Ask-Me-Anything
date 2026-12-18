@@ -95,7 +95,7 @@ Depois acesse `http://localhost:5173`.
 
 ## 🔧 O que eu mudei nesta revisão
 
-Revisei o projeto antes de publicar com a ajuda do **Claude**, a IA da Anthropic. Ele me ajudou a revisar o código inteiro, encontrar e corrigir os bugs e fazer estas mudanças em relação ao código das aulas:
+Revisei o projeto antes de publicar com a ajuda do **Claude**. Ele me ajudou a revisar o código inteiro, encontrar e corrigir os bugs e fazer estas mudanças em relação ao código das aulas:
 
 **API (Go)**
 
