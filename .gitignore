@@ -1,0 +1,14 @@
+# Dependências e build do front-end
+node_modules
+web/dist
+
+# Variáveis de ambiente (use os arquivos env.example como modelo)
+.env
+*.local
+
+# Logs e arquivos do sistema/editor
+*.log
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
