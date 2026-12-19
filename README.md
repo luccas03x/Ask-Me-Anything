@@ -40,6 +40,27 @@ O repositório tem duas partes:
 - **Tempo real**: perguntas novas, curtidas e perguntas respondidas aparecem na tela de todo mundo sem recarregar
 - **Perguntas respondidas** ficam apagadas e não podem mais ser curtidas. Quem marca como respondida é o dono da sala, pela rota `PATCH /answer` da API (como na aula, essa parte não tem botão no front-end)
 
+## 🛠️ Tecnologias
+
+**API**
+
+- Go
+- PostgreSQL e Docker Compose (com pgAdmin)
+- [chi](https://github.com/go-chi/chi) (rotas e middlewares)
+- [pgx](https://github.com/jackc/pgx) (driver do PostgreSQL)
+- [sqlc](https://sqlc.dev/) (gera código Go a partir de SQL)
+- [tern](https://github.com/jackc/tern) (migrações)
+- [gorilla/websocket](https://github.com/gorilla/websocket)
+
+**Front-end**
+
+- React 19 e TypeScript
+- Vite
+- Tailwind CSS
+- TanStack React Query
+- React Router
+- lucide-react (ícones) e sonner (toasts)
+
 ## 🌐 Versão web
 
 Como o GitHub Pages não roda Go nem PostgreSQL, a versão publicada funciona só no navegador. As telas e o código do front-end são os mesmos, mas no lugar da API as salas e perguntas ficam salvas no `localStorage`, e no lugar do WebSocket é usado um `BroadcastChannel`, que avisa as outras abas do mesmo navegador.
@@ -120,27 +141,6 @@ Revisei o projeto antes de publicar com a ajuda do **Claude**. Ele me ajudou a r
 - **Botão de compartilhar**: era `type="submit"`, chamava `canShare()` sem argumentos e não tratava quando a pessoa cancelava.
 - **Botões desabilitados enquanto a requisição roda**, para não criar a mesma sala ou pergunta duas vezes.
 - **Criei a versão web** para o GitHub Pages, com dados salvos no navegador e uma sala de exemplo.
-
-## 🛠️ Tecnologias
-
-**API**
-
-- Go
-- PostgreSQL e Docker Compose (com pgAdmin)
-- [chi](https://github.com/go-chi/chi) (rotas e middlewares)
-- [pgx](https://github.com/jackc/pgx) (driver do PostgreSQL)
-- [sqlc](https://sqlc.dev/) (gera código Go a partir de SQL)
-- [tern](https://github.com/jackc/tern) (migrações)
-- [gorilla/websocket](https://github.com/gorilla/websocket)
-
-**Front-end**
-
-- React 19 e TypeScript
-- Vite
-- Tailwind CSS
-- TanStack React Query
-- React Router
-- lucide-react (ícones) e sonner (toasts)
 
 ## 🧠 O que eu aprendi
 
